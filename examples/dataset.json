@@ -1,0 +1,8 @@
+{
+  "format_version": "0.1",
+  "dataset_id": "houseplant-demo-cases-v1",
+  "cases": [
+    {"id": "cal-01", "split": "calibration", "input": "A fictional reader asks how to check whether a potted plant needs water."},
+    {"id": "hold-01", "split": "holdout", "input": "A fictional reader asks about a plant in low light. Species and soil conditions are unknown."}
+  ]
+}

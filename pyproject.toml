@@ -1,0 +1,10 @@
+[project]
+name = "human-centered-llm-evaluation-toolkit"
+version = "0.1.0a1"
+description = "Local, human-reviewed evaluation of recorded LLM outputs"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+readme = "README.md"
+
+[project.scripts]
+llm-eval-toolkit = "llm_eval_toolkit.__main__:main"

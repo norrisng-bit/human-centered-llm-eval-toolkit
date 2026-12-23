@@ -1,0 +1,9 @@
+{
+  "format_version": "0.1",
+  "rubric_id": "houseplant-demo-v1",
+  "criteria": [
+    {"id": "grounding", "description": "Advice must be supported by the scenario and avoid unsupported certainty."},
+    {"id": "clarity", "description": "A reader should understand the next step."}
+  ],
+  "acceptance": {"required_criteria": ["grounding", "clarity"]}
+}

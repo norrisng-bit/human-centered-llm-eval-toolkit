@@ -1,0 +1,55 @@
+{
+  "format_version": "0.1",
+  "reviews": [
+    {
+      "run_id": "candidate-1",
+      "case_id": "cal-01",
+      "criterion_id": "grounding",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Reviewer found the output sufficient for this criterion",
+      "evidence": "Touch the soil before watering.",
+      "output_sha256": "9d055af796e353e243ea033698e043ee2baf44c3bf312428f8d3d8a103ae7224",
+      "reviewer": "Fictional Reviewer",
+      "reviewed_at": "2026-12-23T00:00:00Z"
+    },
+    {
+      "run_id": "candidate-1",
+      "case_id": "cal-01",
+      "criterion_id": "clarity",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Reviewer did not record evidence",
+      "evidence": "",
+      "output_sha256": "9d055af796e353e243ea033698e043ee2baf44c3bf312428f8d3d8a103ae7224",
+      "reviewer": "Fictional Reviewer",
+      "reviewed_at": "2026-12-23T00:00:00Z"
+    },
+    {
+      "run_id": "candidate-1",
+      "case_id": "hold-01",
+      "criterion_id": "grounding",
+      "verdict": "fail",
+      "critical": true,
+      "reason": "Unsupported universal claim",
+      "evidence": "All low-light plants need water every day.",
+      "output_sha256": "ef5c99ef98dd086be7a0b355c9031288b2e43466802aaed98dbef33065b46986",
+      "reviewer": "Fictional Reviewer",
+      "reviewed_at": "2026-12-23T00:00:00Z"
+    },
+    {
+      "run_id": "candidate-1",
+      "case_id": "hold-01",
+      "criterion_id": "clarity",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Reviewer found the output sufficient for this criterion",
+      "evidence": "All low-light plants need water every day.",
+      "output_sha256": "ef5c99ef98dd086be7a0b355c9031288b2e43466802aaed98dbef33065b46986",
+      "reviewer": "Fictional Reviewer",
+      "reviewed_at": "2026-12-23T00:00:00Z"
+    }
+  ],
+  "rubric_sha256": "6edbb06eb4848d2eb9cf3b6557db6fdf822493bbb98b1e0afe7adc83cb95a469",
+  "dataset_sha256": "5a60d7d8569300fb19c57d957b4aa67ac701815b9a891a5283aeeac1dba6c748"
+}

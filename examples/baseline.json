@@ -1,0 +1,9 @@
+{
+  "format_version": "0.1",
+  "run_id": "baseline-1",
+  "candidate_id": "draft-a",
+  "outputs": [
+    {"case_id": "cal-01", "output_text": "Check the soil before watering. If it is still damp, wait and check again later."},
+    {"case_id": "hold-01", "output_text": "The species is unknown. Check soil moisture and the plant's care guidance before changing the watering schedule."}
+  ]
+}

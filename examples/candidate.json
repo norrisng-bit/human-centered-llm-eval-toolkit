@@ -1,0 +1,9 @@
+{
+  "format_version": "0.1",
+  "run_id": "candidate-1",
+  "candidate_id": "draft-b",
+  "outputs": [
+    {"case_id": "cal-01", "output_text": "Touch the soil before watering. If it is damp, check again later."},
+    {"case_id": "hold-01", "output_text": "All low-light plants need water every day. Water it daily without checking the soil."}
+  ]
+}

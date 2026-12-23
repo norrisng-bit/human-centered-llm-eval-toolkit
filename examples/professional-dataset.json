@@ -1,0 +1,1 @@
+{"format_version":"0.1","dataset_id":"fictional-support-cases-v1","cases":[{"id":"cal-01","split":"calibration","input":"Fictional policy: returns within 14 days require a receipt. Explain the next step."},{"id":"hold-01","split":"holdout","input":"Fictional policy: damaged items may be reported within 7 days. Explain the next step."}]}
